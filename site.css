@@ -45,6 +45,18 @@ li::before { content: counter(step); color: var(--mint); font-weight: 800; }
 footer { margin-top: 3.9rem; border-top: 1px solid var(--line); color: var(--body); min-height: 3.75rem; font-size: 1.25rem; font-weight: 530; }
 .policy .answer { font-size: clamp(1.05rem,1.52vw,1.25rem); line-height: 1.5; max-width: 47rem; }
 .policy .answer a { overflow-wrap: anywhere; }
+@media (min-width: 901px) {
+    body { width: min(76.5vw, 63.625rem); }
+    header a { letter-spacing: .01em; }
+    .brand { letter-spacing: .014em; }
+    h1 { font-size: clamp(2.5rem,5.8vw,4.8125rem); letter-spacing: .012em; line-height: 1.01; margin-top: .59em; }
+    .intro { font-weight: 505; letter-spacing: .012em; max-width: 39rem; }
+    .email { letter-spacing: .008em; margin-top: 1.75rem; }
+    summary { font-size: clamp(1.2rem,2.24vw,1.86rem); letter-spacing: .009em; padding-block: .72rem; }
+    .answer { font-weight: 450; letter-spacing: .01em; margin-bottom: 1.38rem; }
+    .answer li { margin-top: .52rem; }
+    footer { letter-spacing: .015em; font-weight: 490; }
+}
 @media (max-width: 900px) {
     body { width: 88%; }
     .brand { gap: .65rem; font-size: 1.65rem; }
